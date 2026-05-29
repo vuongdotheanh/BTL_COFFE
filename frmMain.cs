@@ -65,11 +65,11 @@
                 DialogResult result = MessageBox.Show("Bạn có muốn đăng xuất không?", "Xác nhận",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
                 if (result == DialogResult.Yes)
                 {
-<<<<<<< HEAD
+
                     frmlogin f = new frmlogin();
-=======
-                    Form1 f = new Form1();
->>>>>>> a53cbd37d40072ee86c114c7d9f442a02606c632
+
+                
+
                     f.Show();
 
                     this.Close();
