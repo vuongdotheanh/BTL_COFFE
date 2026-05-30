@@ -33,7 +33,7 @@
                 namelog = hoTen;
                 Chuclog = chucVu;
                 TKlog = taiKhoan;
-                if(Chuclog == "Thu ngân" || Chuclog == "Phục vụ")
+                if(Chuclog == "thungan" || Chuclog == "phucvu")
                 {
                     mnuQL.Enabled = false;
                 }
@@ -92,6 +92,11 @@
             frmDMK f = new frmDMK(TKlog);    
             f.ShowDialog();
             
+        }
+
+        private void thanhToánToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
         }
     }
     }

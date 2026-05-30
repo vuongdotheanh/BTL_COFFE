@@ -115,7 +115,7 @@ namespace BTL_COFFE
             lammoi();
             loadDta();
         }
-
+        // add                                                                                                                                                   //ADD
         private void btnThem_Click(object sender, EventArgs e)
         {
             SqlConnection connSqlSTR = new SqlConnection(conn);
@@ -189,7 +189,7 @@ namespace BTL_COFFE
                 }
             }
         }
-
+        // edit                                                                  //EDIt
         private void btnSua_Click(object sender, EventArgs e)
         {
             SqlConnection connSql = new SqlConnection(conn);
@@ -253,7 +253,7 @@ namespace BTL_COFFE
                 }
             }
         }
-
+        // xoa                                                             //DELETE
         private void btnXoa_Click(object sender, EventArgs e)
         {
             SqlConnection connSql = new SqlConnection(conn);
@@ -299,7 +299,7 @@ namespace BTL_COFFE
                 return;
             }
         }
-
+        // chon anh                                                                 //CHON ANH              
         private void btnChon_Click(object sender, EventArgs e)
         {
             OpenFileDialog ofder = new OpenFileDialog();
